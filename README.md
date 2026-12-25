@@ -47,7 +47,7 @@ Lit windows are orange boxes and dark ones are grey. The snow is 5,000 particles
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@DevJubjang](https://github.com/DevJubjang), [@fordntp](https://github.com/fordntp)
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@JubjangDevper](https://github.com/JubjangDevper), [@fordntp](https://github.com/fordntp)
 
 <br>
 
