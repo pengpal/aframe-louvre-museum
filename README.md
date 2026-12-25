@@ -2,7 +2,9 @@
 
 `A-Frame 1.0` `WebVR` `HTML`
 
-A 3D scene of the Louvre courtyard on a snowy night. I built it by hand in 2020 from basic shapes and a few image textures, with no 3D models.
+A 3D scene of the Louvre courtyard on a snowy night. We built it by hand in 2020 from basic shapes and a few image textures, with no 3D models.
+
+[Walk around it](https://pengpal.github.io/aframe-louvre-museum/)
 
 <img src="preview.png" alt="The Louvre courtyard at night with the glass pyramid, lit windows and falling snow" width="100%">
 
