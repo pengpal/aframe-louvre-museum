@@ -21,3 +21,8 @@ python3 -m http.server
 ```
 
 Then open `http://localhost:8000`. You need an internet connection because A-Frame loads from its website.
+
+<br>
+
+<a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aframe-louvre-museum-light.svg" alt="Back to pengpal's profile"></a>
+<a href="https://github.com/pengpal#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aframe-louvre-museum-dark.svg" alt="Back to pengpal's profile"></a>
